@@ -14,7 +14,8 @@ set_target_properties(densifyApp PROPERTIES
 )
 
 target_link_libraries(densifyApp
-    PRIVATE Qt6::Quick densifyUI
+    PRIVATE  Qt6::Quick
+    PRIVATE densifyUI
 )
 
 include(GNUInstallDirs)
