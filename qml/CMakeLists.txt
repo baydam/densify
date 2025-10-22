@@ -9,6 +9,7 @@ qt_add_qml_module(densifyUI
         Main.qml
         # Components
         components/PixelInput.qml
+        components/Header.qml
         # Themes
         themes/Colors.qml
 )
