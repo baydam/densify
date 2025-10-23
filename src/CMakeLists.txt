@@ -1,6 +1,6 @@
-qt_add_executable(densifyApp
-    main.cpp
-)
+set(sources main.cpp)
+qt_add_resources(sources ../resources/assets.qrc)
+qt_add_executable(densifyApp ${sources})
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
 # If you are developing for iOS or macOS you should consider setting an
@@ -14,7 +14,7 @@ set_target_properties(densifyApp PROPERTIES
 )
 
 target_link_libraries(densifyApp
-    PRIVATE  Qt6::Quick
+    PRIVATE Qt6::Quick
     PRIVATE densifyUI
 )
 
