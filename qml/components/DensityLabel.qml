@@ -2,10 +2,9 @@ import QtQuick
 import QtQuick.Layouts
 
 Item {
-    id: densityLabel
+    required property string label
+    required property string multiplier
 
-    property string label: ""
-    property string multiplier: ""
     property int bottomMargin: 10
 
     width: 130
