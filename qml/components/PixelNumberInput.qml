@@ -13,6 +13,8 @@ Item {
     width: componentWidth
     height: componentHeight
 
+    signal pixelValueChanged(int pixelValue)
+
     RowLayout {
         anchors.centerIn: parent
         spacing: 0
@@ -44,6 +46,10 @@ Item {
                     color: Colors.darkGreyColor
                     width: 2
                     onHeightChanged: height = 32
+                }
+
+                onTextChanged: {
+                    pixelValueChanged(text)
                 }
             }
         }
