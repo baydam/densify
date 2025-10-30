@@ -4,8 +4,8 @@ import QtQuick.Layouts
 RowLayout {
     id: densityPerPixelRow
 
-    required property string label
-    required property string multiplier
+    property alias label: densityLabel.label
+    property alias multiplier: densityLabel.multiplier
     property real factor
     property real widthValue
     property real heightValue
@@ -17,14 +17,15 @@ RowLayout {
     signal heightPixelValueChanged(int heightPixelValue)
 
     DensityLabel {
-        label: densityPerPixelRow.label
-        multiplier: densityPerPixelRow.multiplier
+        id: densityLabel
+        label: label
+        multiplier: multiplier
     }
     PixelNumberInput {
         id: widthInput
         value: widthValue
         onPixelValueChanged: function (pixelValue) {
-            widthPixelValueChanged(pixelValue)
+            widthPixelValueChanged(pixelValue);
         }
     }
 
@@ -32,11 +33,11 @@ RowLayout {
         id: heightInput
         value: heightValue
         onPixelValueChanged: function (pixelValue) {
-            heightPixelValueChanged(pixelValue)
+            heightPixelValueChanged(pixelValue);
         }
     }
 
     Component.onCompleted: {
-        factor = parseFloat(multiplier.slice(0, -1))
+        factor = parseFloat(multiplier.slice(0, -1));
     }
 }
