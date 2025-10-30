@@ -23,7 +23,7 @@ RowLayout {
     PixelNumberInput {
         id: widthInput
         value: widthValue
-        onPixelValueChanged: {
+        onPixelValueChanged: function (pixelValue) {
             widthPixelValueChanged(pixelValue)
         }
     }
@@ -31,7 +31,7 @@ RowLayout {
     PixelNumberInput {
         id: heightInput
         value: heightValue
-        onPixelValueChanged: {
+        onPixelValueChanged: function (pixelValue) {
             heightPixelValueChanged(pixelValue)
         }
     }
