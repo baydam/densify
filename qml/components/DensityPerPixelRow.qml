@@ -13,6 +13,9 @@ RowLayout {
     spacing: 20
     Layout.fillWidth: true
 
+    signal widthPixelValueChanged(int widthPixelValue)
+    signal heightPixelValueChanged(int heightPixelValue)
+
     DensityLabel {
         label: densityPerPixelRow.label
         multiplier: densityPerPixelRow.multiplier
@@ -20,14 +23,20 @@ RowLayout {
     PixelNumberInput {
         id: widthInput
         value: widthValue
+        onPixelValueChanged: {
+            widthPixelValueChanged(pixelValue)
+        }
     }
 
     PixelNumberInput {
         id: heightInput
         value: heightValue
+        onPixelValueChanged: {
+            heightPixelValueChanged(pixelValue)
+        }
     }
+
     Component.onCompleted: {
         factor = parseFloat(multiplier.slice(0, -1))
-        console.log("Factory for " + label + " is " + factor)
     }
 }
