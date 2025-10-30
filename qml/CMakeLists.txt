@@ -15,5 +15,9 @@ qt_add_qml_module(densifyUI
         components/PixelNumberInput.qml
         # Themes
         themes/Colors.qml
+
+    RESOURCES
+        models/dpiRowModel.js
 )
+
 
