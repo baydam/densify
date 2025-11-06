@@ -7,7 +7,7 @@ Item {
 
     property int bottomMargin: 10
 
-    width: 130
+    width: 124
     height: 48
 
     RowLayout {
