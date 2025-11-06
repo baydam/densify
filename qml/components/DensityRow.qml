@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 
 RowLayout {
-    id: densityPerPixelRow
+    id: densityRow
 
     property alias label: densityLabel.label
     property alias multiplier: densityLabel.multiplier
@@ -21,7 +21,8 @@ RowLayout {
         label: label
         multiplier: multiplier
     }
-    PixelNumberInput {
+
+    DensityInput {
         id: widthInput
         value: widthValue
         onPixelValueChanged: function (pixelValue) {
@@ -29,7 +30,7 @@ RowLayout {
         }
     }
 
-    PixelNumberInput {
+    DensityInput {
         id: heightInput
         value: heightValue
         onPixelValueChanged: function (pixelValue) {

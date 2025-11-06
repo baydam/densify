@@ -10,9 +10,9 @@ qt_add_qml_module(densifyUI
         Main.qml
         # Components
         components/DensityLabel.qml
-        components/DensityPerPixelRow.qml
-        components/Header.qml
-        components/PixelNumberInput.qml
+        components/DensityRow.qml
+        components/DensityHeader.qml
+        components/DensityInput.qml
         # Themes
         themes/Colors.qml
 
