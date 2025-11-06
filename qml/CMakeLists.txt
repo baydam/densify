@@ -15,12 +15,11 @@ qt_add_qml_module(densifyUI
         components/DensityRow.qml
         components/DensityHeader.qml
         components/DensityInput.qml
+        # Model
+        models/DensifyModel.qml
         # Themes
         themes/Colors.qml
         themes/Sizes.qml
-
-    RESOURCES
-        models/dpiRowModel.js
 )
 
 
