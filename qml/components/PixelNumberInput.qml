@@ -24,7 +24,7 @@ Item {
             TextField {
                 id: numberField
                 anchors.fill: parent
-                text: value == 0 ? "" : Math.round(value * factor).toString()
+                text: value == 0 ? "" : Math.round(value).toString()
                 font.pixelSize: 27
                 color: selected ? Colors.accentColor : Colors.greyColor
                 topPadding: 0
@@ -49,7 +49,9 @@ Item {
                 }
 
                 onTextChanged: {
-                    pixelValueChanged(text)
+                    if (selected) {
+                        pixelValueChanged(text);
+                    }
                 }
             }
         }
