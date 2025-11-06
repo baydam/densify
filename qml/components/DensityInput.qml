@@ -4,14 +4,10 @@ import QtQuick.Layouts
 
 Item {
     property real value: 0
-    property int componentWidth: 120
-    property int componentHeight: 48
-    property int textInputWidth: 80
-    property int textInputheight: 32
     property bool selected: false
 
-    width: componentWidth
-    height: componentHeight
+    width: Sizes.densityInputWidth
+    height: Sizes.densityInputHeight
 
     signal pixelValueChanged(int pixelValue)
 
@@ -19,13 +15,13 @@ Item {
         anchors.centerIn: parent
         spacing: 0
         Rectangle {
-            Layout.preferredWidth: 98
-            Layout.preferredHeight: 32
+            Layout.preferredWidth: Sizes.innerInputWidth
+            Layout.preferredHeight: Sizes.innerInputHeight
             TextField {
                 id: numberField
                 anchors.fill: parent
                 text: value == 0 ? "" : Math.round(value).toString()
-                font.pixelSize: 27
+                font.pixelSize: Sizes.fontLarge
                 color: selected ? Colors.accentColor : Colors.greyColor
                 topPadding: 0
                 bottomPadding: 0
@@ -45,7 +41,7 @@ Item {
                     anchors.verticalCenter: parent.verticalCenter
                     color: Colors.darkGreyColor
                     width: 2
-                    onHeightChanged: height = 32
+                    onHeightChanged: height = Sizes.innerInputHeight
                 }
 
                 onTextChanged: {
@@ -57,12 +53,12 @@ Item {
         }
 
         Rectangle {
-            Layout.preferredWidth: 22
-            Layout.preferredHeight: 32
+            Layout.preferredWidth: Sizes.innerUnitWidth
+            Layout.preferredHeight: Sizes.innerInputHeight
             Text {
                 anchors.fill: parent
                 text: "PX"
-                font.pixelSize: 14
+                font.pixelSize: Sizes.fontMedium
                 font.weight: Font.Medium
                 color: selected ? Colors.accentColor : Colors.lightGreyColor
 

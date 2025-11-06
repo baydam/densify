@@ -10,7 +10,7 @@ RowLayout {
     property real widthValue
     property real heightValue
 
-    spacing: 20
+    spacing: Sizes.densityColumnSpacing
     Layout.fillWidth: true
 
     signal widthPixelValueChanged(int widthPixelValue)

@@ -1,4 +1,6 @@
-set_source_files_properties(themes/Colors.qml PROPERTIES
+set_source_files_properties(
+    themes/Colors.qml PROPERTIES,
+    themes/Sizes.qml PROPERTIES
     QT_QML_SINGLETON_TYPE TRUE
 )
 
@@ -15,6 +17,7 @@ qt_add_qml_module(densifyUI
         components/DensityInput.qml
         # Themes
         themes/Colors.qml
+        themes/Sizes.qml
 
     RESOURCES
         models/dpiRowModel.js

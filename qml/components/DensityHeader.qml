@@ -15,18 +15,18 @@ RowLayout {
         }
     }
 
-    spacing: 20
+    spacing: Sizes.densityColumnSpacing
     Layout.fillWidth: true
-    Layout.preferredHeight: 32
+    Layout.preferredHeight: Sizes.densityHeaderHeight
 
     Repeater {
         model: headerTitleModel
         delegate: Text {
             text: title
-            font.pixelSize: 14
+            font.pixelSize: Sizes.fontMedium
             font.weight: Font.Medium
             color: Colors.accentColor
-            Layout.preferredWidth: title === "DENSITY" ? 124 : 120
+            Layout.preferredWidth: title === "DENSITY" ? Sizes.densityLabelWidth : Sizes.densityInputWidth
         }
     }
 }

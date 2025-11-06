@@ -7,8 +7,8 @@ Item {
 
     property int bottomMargin: 10
 
-    width: 124
-    height: 48
+    width: Sizes.densityLabelWidth
+    height: Sizes.densityLabelHeight
 
     RowLayout {
         anchors.top: parent.top
@@ -17,7 +17,7 @@ Item {
 
         Text {
             text: label
-            font.pixelSize: 14
+            font.pixelSize: Sizes.fontMedium
             font.weight: Font.Bold
             font.capitalization: Font.AllUppercase
             color: Colors.darkGreyColor
@@ -27,7 +27,7 @@ Item {
 
         Text {
             text: multiplier
-            font.pixelSize: 14
+            font.pixelSize: Sizes.fontMedium
             color: Colors.lightGreyColor
             Layout.alignment: Qt.AlignBottom
             Layout.bottomMargin: bottomMargin
