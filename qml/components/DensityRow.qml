@@ -6,7 +6,6 @@ RowLayout {
 
     property alias label: densityLabel.label
     property alias multiplier: densityLabel.multiplier
-    property real factor
     property real widthValue
     property real heightValue
 
@@ -36,9 +35,5 @@ RowLayout {
         onPixelValueChanged: function (pixelValue) {
             heightPixelValueChanged(pixelValue);
         }
-    }
-
-    Component.onCompleted: {
-        factor = parseFloat(multiplier.slice(0, -1));
     }
 }
