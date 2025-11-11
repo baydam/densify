@@ -15,6 +15,7 @@ qt_add_qml_module(densifyUI
         components/DensityRow.qml
         components/DensityHeader.qml
         components/DensityInput.qml
+        components/Header.qml
         # Model
         models/DensifyModel.qml
         # Themes
